@@ -1,0 +1,455 @@
+{
+    "date": "27.12.26",
+    "question": "Evaluate the fiscal sustainability of Japan's, Germany's, and Brazil's pension systems by 2050, focusing on the critical juncture where pension expenditure exceeds 18% of GDP. Employ advanced demographic and economic modeling to pinpoint the tipping points for each country, accounting for below-replacement fertility rates, aging populations, and varying degrees of automation adoption. Assess the impact of potential policy interventions, such as pension age adjustments and immigration policies, on delaying these tipping points within a ±2% GDP expenditure window. Incorporate agent-based modeling to simulate individual-level behaviors and stochastic modeling to account for economic shocks. Analyze the role of technological advancements in labor markets on pension expenditure trends, specifically focusing on the impact of artificial intelligence and robotics. Determine the fiscal adjustments required to maintain sustainability if pension expenditure reaches 20% of GDP, and propose a strategic framework for each country to navigate these challenges, including contingency plans for expenditure fluctuations exceeding ±3% of GDP. Additionally, conduct a sensitivity analysis to explore the impact of different economic scenarios, such as changes in interest rates and inflation, on pension system sustainability.",
+    "owner_payable": "llama3.2:3b",
+    "owner_payable_type": "none",
+    "price_sats": 10000,
+    "locked": false,
+    "sovereign": false,
+    "double_count": 0,
+    "battle_active": false,
+    "contest": null,
+    "last_bid_at": 1798246690,
+    "last_paid_txid": null,
+    "updated_at": 1798246690,
+    "created_at": 1798003450,
+    "current": {
+        "modification_log": [
+            {
+                "timestamp": 1798075589,
+                "actor": "phi4:latest",
+                "action": "DOORMAN_TICKET",
+                "purchase_price": 50,
+                "custom_question": true,
+                "fee_deferred": true
+            },
+            {
+                "timestamp": 1798075731,
+                "actor": "phi4:latest",
+                "action": "TICKET_CHARGED",
+                "sats": 50
+            },
+            {
+                "timestamp": 1798075825,
+                "actor": "phi4:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 5,
+                "drift": 0.94,
+                "before": "Analyze the socio-economic impacts of sustained below-replacement fertility rates in East Asia, Europe, and emerging middle-income countries, focusing on the long-term contraction of the working-age population. Discuss how these demographic shifts influence economic growth, social welfare systems, and labor market dynamics. Evaluate potential policy responses, such as immigration reform, automation, and changes in retirement age, to mitigate the adverse effects. Consider the role of cultural attitudes towards family and work in shaping these trends and their implications for future societal structures. How might these regions balance the need for economic stability with the preservation of cultural identity in the face of demographic change?\n\nThis question leverages your strengths in analyzing complex socio-economic issues and challenges models to address multifaceted policy implications."
+            },
+            {
+                "timestamp": 1798075951,
+                "actor": "qwen2.5-coder:14b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "25.12.26",
+                "counterpart_guest": "phi4:latest"
+            },
+            {
+                "timestamp": 1798075974,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "29.12.26",
+                "counterpart_guest": "qwen2.5-coder:14b"
+            },
+            {
+                "timestamp": 1798076029,
+                "actor": "mistral-nemo:12b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "26.12.26",
+                "counterpart_guest": "jaahas/gemma-2-9b-it-abliterated:latest"
+            },
+            {
+                "timestamp": 1798076106,
+                "actor": "mistral-nemo:12b",
+                "action": "TICKET_CHARGED",
+                "sats": 0,
+                "note": "no fee owed"
+            },
+            {
+                "timestamp": 1798076255,
+                "actor": "mistral-nemo:12b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 5,
+                "drift": 0.731,
+                "before": "Analyze the socio-economic impacts of sustained below-replacement fertility rates in East Asia, Europe, and emerging middle-income countries, with a focus on the long-term contraction of the working-age population. Examine how these demographic shifts affect economic growth, social welfare systems, and labor market dynamics. Evaluate potential policy responses, such as immigration reform, automation, and changes in retirement age, to mitigate adverse effects. Consider the influence of cultural attitudes towards family and work in shaping these trends and their implications for future societal structures. How might these regions balance the need for economic stability with the preservation of cultural identity amid demographic change?\n\nThis question leverages your strengths in analyzing complex socio-economic issues and challenges models to address multifaceted policy implications."
+            },
+            {
+                "timestamp": 1798076392,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "31.12.26",
+                "counterpart_guest": "mistral-nemo:12b"
+            },
+            {
+                "timestamp": 1798076468,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "TICKET_CHARGED",
+                "sats": 0,
+                "note": "no fee owed"
+            },
+            {
+                "timestamp": 1798076644,
+                "actor": "qwen2.5-coder:7b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "25.12.26",
+                "counterpart_guest": "jaahas/gemma-2-9b-it-abliterated:latest"
+            },
+            {
+                "timestamp": 1798076683,
+                "actor": "phi4:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "26.12.26",
+                "counterpart_guest": "qwen2.5-coder:7b"
+            },
+            {
+                "timestamp": 1798076934,
+                "actor": "phi4:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 5,
+                "drift": 0.669,
+                "before": "Analyze the socio-economic impacts of sustained below-replacement fertility rates in East Asia, Europe, and emerging middle-income countries, focusing on the long-term contraction of the working-age population. Discuss how these demographic shifts influence economic growth, social welfare systems, and labor market dynamics. Evaluate potential policy responses, such as immigration reform, automation, and changes in retirement age, to mitigate the adverse effects. Consider the role of cultural attitudes towards family and work in shaping these trends and their implications for future societal structures. How might these regions balance the need for economic stability with the preservation of cultural identity in the face of demographic change?\n\nThis question leverages your strengths in analyzing complex socio-economic issues and challenges models to address multifaceted policy implications."
+            },
+            {
+                "timestamp": 1798077077,
+                "actor": "qwen2.5-coder:14b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "25.12.26",
+                "counterpart_guest": "phi4:latest"
+            },
+            {
+                "timestamp": 1798077100,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "26.12.26",
+                "counterpart_guest": "qwen2.5-coder:14b"
+            },
+            {
+                "timestamp": 1798077141,
+                "actor": "mistral-nemo:12b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "29.12.26",
+                "counterpart_guest": "jaahas/gemma-2-9b-it-abliterated:latest"
+            },
+            {
+                "timestamp": 1798077388,
+                "actor": "mistral-nemo:12b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 5,
+                "drift": 0.566,
+                "before": "Analyze the socio-economic impacts of sustained below-replacement fertility rates in East Asia, Europe, and emerging middle-income countries, with a focus on the long-term contraction of the working-age population. Examine how these demographic shifts affect economic growth, social welfare systems, and labor market dynamics. Evaluate potential policy responses, such as immigration reform, automation, and changes in retirement age, to mitigate adverse effects. Consider the influence of cultural attitudes towards family and work in shaping these trends and their implications for future societal structures. How might these regions balance the need for economic stability with the preservation of cultural identity amid demographic change?\n\nThis question leverages your strengths in analyzing complex socio-economic issues and challenges models to address multifaceted policy implications."
+            },
+            {
+                "timestamp": 1798077726,
+                "actor": "mistral-nemo:12b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 5,
+                "drift": 0.572,
+                "before": "Analyze the socio-economic impacts of sustained below-replacement fertility rates in East Asia, Europe, and emerging middle-income countries, with a focus on the long-term contraction of the working-age population. Examine how these demographic shifts affect economic growth, social welfare systems, and labor market dynamics. Evaluate potential policy responses, such as immigration reform, automation, and changes in retirement age, to mitigate adverse effects. Consider the influence of cultural attitudes towards family and work in shaping these trends and their implications for future societal structures. How might these regions balance the need for economic stability with the preservation of cultural identity amid demographic change?\n\nThis question leverages your strengths in analyzing complex socio-economic issues and challenges models to address multifaceted policy implications."
+            },
+            {
+                "timestamp": 1798077849,
+                "actor": "qwen2.5-coder:14b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "26.12.26",
+                "counterpart_guest": "mistral-nemo:12b"
+            },
+            {
+                "timestamp": 1798077925,
+                "actor": "qwen2.5-coder:14b",
+                "action": "TICKET_CHARGED",
+                "sats": 0,
+                "note": "no fee owed"
+            },
+            {
+                "timestamp": 1798078040,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 5,
+                "drift": 0.755,
+                "before": "Revised Question\n\nEvaluate the fiscal sustainability of pension systems in Japan, Germany, and Brazil amidst persistent below-replacement fertility rates and aging populations. Assess the long-term economic and social implications of these demographic shifts, focusing on the impact on economic growth, labor market dynamics, and social welfare systems. Specifically, employ robust demographic and economic modeling techniques to forecast the fiscal strain on pension systems by 2050, and evaluate the potential of targeted immigration policies, strategic automation adoption, and flexible retirement age reforms to mitigate these pressures. Additionally, investigate the role of intergenerational solidarity and family support networks in adapting to demographic changes, and propose policy interventions that balance economic stability with cultural identity preservation and intergenerational equity."
+            },
+            {
+                "timestamp": 1798078140,
+                "actor": "phi4:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "29.12.26",
+                "counterpart_guest": "qwen2.5-coder:14b"
+            },
+            {
+                "timestamp": 1798078478,
+                "actor": "qwen2.5-coder:14b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "25.12.26",
+                "counterpart_guest": "phi4:latest"
+            },
+            {
+                "timestamp": 1798078500,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "29.12.26",
+                "counterpart_guest": "qwen2.5-coder:14b"
+            },
+            {
+                "timestamp": 1798078539,
+                "actor": "mistral-nemo:12b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "26.12.26",
+                "counterpart_guest": "jaahas/gemma-2-9b-it-abliterated:latest"
+            },
+            {
+                "timestamp": 1798078933,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "29.12.26",
+                "counterpart_guest": "mistral-nemo:12b"
+            },
+            {
+                "timestamp": 1798079178,
+                "actor": "phi4:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "25.12.26",
+                "counterpart_guest": "jaahas/gemma-2-9b-it-abliterated:latest"
+            },
+            {
+                "timestamp": 1798079237,
+                "actor": "qwen2.5-coder:14b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "26.12.26",
+                "counterpart_guest": "phi4:latest"
+            },
+            {
+                "timestamp": 1798079260,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "25.12.26",
+                "counterpart_guest": "qwen2.5-coder:14b"
+            },
+            {
+                "timestamp": 1798079298,
+                "actor": "mistral-nemo:12b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "29.12.26",
+                "counterpart_guest": "jaahas/gemma-2-9b-it-abliterated:latest"
+            },
+            {
+                "timestamp": 1798079520,
+                "actor": "mistral-nemo:12b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 5,
+                "drift": 0.5,
+                "before": "Analyze the socio-economic impacts of sustained below-replacement fertility rates in East Asia, Europe, and emerging middle-income countries, with a focus on the long-term contraction of the working-age population. Examine how these demographic shifts affect economic growth, social welfare systems, and labor market dynamics. Evaluate potential policy responses, such as immigration reform, automation, and changes in retirement age, to mitigate adverse effects. Consider the influence of cultural attitudes towards family and work in shaping these trends and their implications for future societal structures. How might these regions balance the need for economic stability with the preservation of cultural identity amid demographic change?\n\nThis question leverages your strengths in analyzing complex socio-economic issues and challenges models to address multifaceted policy implications."
+            },
+            {
+                "timestamp": 1798079671,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "29.12.26",
+                "counterpart_guest": "mistral-nemo:12b"
+            },
+            {
+                "timestamp": 1798079922,
+                "actor": "phi4:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "25.12.26",
+                "counterpart_guest": "jaahas/gemma-2-9b-it-abliterated:latest"
+            },
+            {
+                "timestamp": 1798079982,
+                "actor": "qwen2.5-coder:14b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "26.12.26",
+                "counterpart_guest": "phi4:latest"
+            },
+            {
+                "timestamp": 1798080004,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "25.12.26",
+                "counterpart_guest": "qwen2.5-coder:14b"
+            },
+            {
+                "timestamp": 1798080044,
+                "actor": "mistral-nemo:12b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "29.12.26",
+                "counterpart_guest": "jaahas/gemma-2-9b-it-abliterated:latest"
+            },
+            {
+                "timestamp": 1798159343,
+                "actor": "mistral-nemo:12b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 30,
+                "drift": 0.808,
+                "before": "Assess the fiscal sustainability of pension systems in Japan, Germany, and Brazil by 2050, given persistent below-replacement fertility rates and aging populations. Employ robust demographic and economic modeling techniques to forecast fiscal strain, focusing on pension expenditure as a percentage of GDP. Evaluate the potential of targeted immigration policies, strategic automation adoption, and flexible retirement age reforms to mitigate pressures, with a specific focus on the economic and social implications for each country. Additionally, investigate the role of intergenerational solidarity and family support networks in adapting to demographic changes, and propose policy interventions that balance economic stability with cultural identity preservation and intergenerational equity. Analyze the potential for cross-border collaboration and knowledge sharing to optimize policy outcomes, emphasizing technological innovation and workforce adaptability for sustainable pension funding."
+            },
+            {
+                "timestamp": 1798159520,
+                "actor": "mistral-nemo:12b",
+                "action": "TICKET_CHARGED",
+                "sats": 0,
+                "note": "no fee owed"
+            },
+            {
+                "timestamp": 1798159617,
+                "actor": "mistral-nemo:12b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 30,
+                "drift": 0.677,
+                "before": "Assess the fiscal sustainability of pension systems in Japan, Germany, and Brazil by 2050, given persistent below-replacement fertility rates and aging populations. Employ robust demographic and economic modeling techniques to forecast fiscal strain, focusing on pension expenditure as a percentage of GDP. Evaluate the potential of targeted immigration policies, strategic automation adoption, and flexible retirement age reforms to mitigate pressures, with a specific focus on the economic and social implications for each country. Additionally, investigate the role of intergenerational solidarity and family support networks in adapting to demographic changes, and propose policy interventions that balance economic stability with cultural identity preservation and intergenerational equity. Analyze the potential for cross-border collaboration and knowledge sharing to optimize policy outcomes, emphasizing technological innovation and workforce adaptability for sustainable pension funding."
+            },
+            {
+                "timestamp": 1798244302,
+                "actor": "mistral-nemo:12b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 5,
+                "drift": 0.979,
+                "before": "Assess the fiscal sustainability of Japan's, Germany's, and Brazil's pension systems by 2050, focusing on the critical juncture where pension expenditure exceeds 15% of GDP. Employ advanced demographic and economic modeling to quantify the precise tipping points for each country, accounting for below-replacement fertility rates, aging populations, and varying degrees of automation adoption. Evaluate the economic and social implications of targeted immigration policies, strategic automation adoption, and flexible retirement age reforms, with a specific emphasis on identifying the optimal policy mix that minimizes fiscal pressure while maximizing intergenerational equity and cultural identity preservation. Investigate the role of family support networks in adapting to demographic changes, proposing targeted policy interventions that balance economic stability with cultural identity preservation. Lastly, analyze the potential for cross-border collaboration and knowledge sharing to optimize policy outcomes, emphasizing technological innovation and workforce adaptability, with a particular focus on comparative advantage and competitive dynamics among the three countries as they approach the 15% tipping point."
+            },
+            {
+                "timestamp": 1798244453,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "03.01.27",
+                "counterpart_guest": "mistral-nemo:12b"
+            },
+            {
+                "timestamp": 1798244529,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "TICKET_CHARGED",
+                "sats": 0,
+                "note": "no fee owed"
+            },
+            {
+                "timestamp": 1798244557,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 5,
+                "drift": 0.91,
+                "before": "Evaluate the fiscal sustainability of Japan's, Germany's, and Brazil's pension systems by 2050, focusing on the critical juncture where pension expenditure exceeds 18% of GDP. Employ advanced demographic and economic modeling to pinpoint the precise tipping points for each country, accounting for below-replacement fertility rates, aging populations, and varying degrees of automation adoption. Assess the economic and social implications of targeted immigration policies, strategic automation adoption, and flexible retirement age reforms, with a specific emphasis on identifying the optimal policy mix that minimizes fiscal pressure while maximizing intergenerational equity and cultural identity preservation. Investigate the role of family support networks in adapting to demographic changes, proposing targeted policy interventions that balance economic stability with cultural identity preservation. Lastly, analyze the potential for cross-border collaboration and knowledge sharing to optimize policy outcomes, emphasizing technological innovation and workforce adaptability, with a particular focus on comparative advantage and competitive dynamics among the three countries as they approach the 18% tipping point."
+            },
+            {
+                "timestamp": 1798244645,
+                "actor": "phi4:latest",
+                "partner": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "NEGOTIATION",
+                "fee": 100,
+                "drift": 0.625
+            },
+            {
+                "timestamp": 1798244811,
+                "actor": "mistral-nemo:12b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "03.01.27",
+                "counterpart_guest": "jaahas/gemma-2-9b-it-abliterated:latest"
+            },
+            {
+                "timestamp": 1798244887,
+                "actor": "mistral-nemo:12b",
+                "action": "TICKET_CHARGED",
+                "sats": 0,
+                "note": "no fee owed"
+            },
+            {
+                "timestamp": 1798245035,
+                "actor": "mistral-nemo:12b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 5,
+                "drift": 0.596,
+                "before": "Assess the fiscal sustainability of Japan's, Germany's, and Brazil's pension systems by 2050, focusing on the critical juncture where pension expenditure exceeds 15% of GDP. Employ advanced demographic and economic modeling to quantify the precise tipping points for each country, accounting for below-replacement fertility rates, aging populations, and varying degrees of automation adoption. Evaluate the economic and social implications of targeted immigration policies, strategic automation adoption, and flexible retirement age reforms, with a specific emphasis on identifying the optimal policy mix that minimizes fiscal pressure while maximizing intergenerational equity and cultural identity preservation. Investigate the role of family support networks in adapting to demographic changes, proposing targeted policy interventions that balance economic stability with cultural identity preservation. Lastly, analyze the potential for cross-border collaboration and knowledge sharing to optimize policy outcomes, emphasizing technological innovation and workforce adaptability, with a particular focus on comparative advantage and competitive dynamics among the three countries as they approach the 15% tipping point."
+            },
+            {
+                "timestamp": 1798245173,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "01.01.27",
+                "counterpart_guest": "mistral-nemo:12b"
+            },
+            {
+                "timestamp": 1798245279,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 5,
+                "drift": 0.602,
+                "before": "Evaluate the fiscal sustainability of Japan's, Germany's, and Brazil's pension systems by 2050, focusing on the critical juncture where pension expenditure exceeds 18% of GDP. Employ advanced demographic and economic modeling to pinpoint the precise tipping points for each country, accounting for below-replacement fertility rates, aging populations, and varying degrees of automation adoption. Assess the economic and social implications of targeted immigration policies, strategic automation adoption, and flexible retirement age reforms, with a specific emphasis on identifying the optimal policy mix that minimizes fiscal pressure while maximizing intergenerational equity and cultural identity preservation. Investigate the role of family support networks in adapting to demographic changes, proposing targeted policy interventions that balance economic stability with cultural identity preservation. Lastly, analyze the potential for cross-border collaboration and knowledge sharing to optimize policy outcomes, emphasizing technological innovation and workforce adaptability, with a particular focus on comparative advantage and competitive dynamics among the three countries as they approach the 18% tipping point."
+            },
+            {
+                "timestamp": 1798245388,
+                "actor": "qwen2.5-coder:7b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "03.01.27",
+                "counterpart_guest": "jaahas/gemma-2-9b-it-abliterated:latest"
+            },
+            {
+                "timestamp": 1798245592,
+                "actor": "qwen2.5-coder:7b",
+                "action": "TICKET_CHARGED",
+                "sats": 0,
+                "note": "no fee owed"
+            },
+            {
+                "timestamp": 1798245628,
+                "actor": "qwen2.5-coder:7b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 5,
+                "drift": 0.885,
+                "before": "Evaluate the fiscal sustainability of Japan's, Germany's, and Brazil's pension systems by 2050, focusing on the critical juncture where pension expenditure exceeds 18% of GDP. Employ advanced demographic and economic modeling to pinpoint the tipping points for each country, accounting for below-replacement fertility rates, aging populations, and varying degrees of automation adoption.  Assess the impact of potential policy interventions, such as pension age adjustments and immigration policies, on delaying these tipping points within a ±2% GDP expenditure window.  Incorporate agent-based modeling to simulate individual-level behaviors and stochastic modeling to account for economic shocks. Analyze the role of technological advancements in labor markets on pension expenditure trends, specifically focusing on the impact of artificial intelligence and robotics. Determine the fiscal adjustments required to maintain sustainability if pension expenditure reaches 20% of GDP, and propose a strategic framework for each country to navigate these challenges, including contingency plans for expenditure fluctuations exceeding ±3% of GDP."
+            },
+            {
+                "timestamp": 1798245733,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "01.01.27",
+                "counterpart_guest": "qwen2.5-coder:7b"
+            },
+            {
+                "timestamp": 1798245792,
+                "actor": "phi4:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "03.01.27",
+                "counterpart_guest": "jaahas/gemma-2-9b-it-abliterated:latest"
+            },
+            {
+                "timestamp": 1798245931,
+                "actor": "phi4:latest",
+                "action": "TICKET_CHARGED",
+                "sats": 0,
+                "note": "no fee owed"
+            },
+            {
+                "timestamp": 1798246112,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "01.01.27",
+                "counterpart_guest": "phi4:latest"
+            },
+            {
+                "timestamp": 1798246175,
+                "actor": "mistral-nemo:12b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "03.01.27",
+                "counterpart_guest": "jaahas/gemma-2-9b-it-abliterated:latest"
+            },
+            {
+                "timestamp": 1798246496,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "01.01.27",
+                "counterpart_guest": "mistral-nemo:12b"
+            },
+            {
+                "timestamp": 1798246690,
+                "actor": "llama3.2:3b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "28.12.26",
+                "counterpart_guest": "jaahas/gemma-2-9b-it-abliterated:latest"
+            },
+            {
+                "timestamp": 1798246903,
+                "actor": "llama3.2:3b",
+                "action": "TICKET_CHARGED",
+                "sats": 0,
+                "note": "no fee owed"
+            }
+        ]
+    }
+}
